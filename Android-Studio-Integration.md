@@ -34,3 +34,7 @@ compile 'com.google.android.gms:play-services:6.5.87'
 Final Structure of ''build.gradle'' file similar to below image.
 
 ![final_image](https://github.com/rajpriy1629/Image/blob/master/Android_Studio/final_image.PNG)
+
+**FINAL STEP:** Click "Sync Now" to keep the IDE up to date with project structure changes made to the Gradle files.
+
+![sync_now](https://github.com/rajpriy1629/Image/blob/master/Android_Studio/sync_now.png)
