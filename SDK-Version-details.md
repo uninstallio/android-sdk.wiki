@@ -25,3 +25,10 @@ c) Events :
 ##### Feature : None
 ##### Bug fix :   
 * InstallReferrerReceiver : Handle ArrayIndexOutOfBoundsException.
+
+===================
+#### VERSION 10.3
+
+##### Feature : None
+##### Bug fix :   
+* NullPointerException : Older version of facebook dialog sometimes generating NullPointerException.
