@@ -48,3 +48,10 @@ c) Events :
 * NullPointerException : Older version of facebook dialog sometimes generate NullPointerException.
 
 ====================
+#### VERSION 10.3
+
+##### Feature : None
+##### Bug fix :   
+* NullPointerException : Older version of facebook dialog sometimes generate NullPointerException.
+
+====================
