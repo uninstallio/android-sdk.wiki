@@ -30,6 +30,13 @@ Ans : You miss to write below permission in AndroidManifest.xml file.
 **NOTE ::** The above permission is optional for android version 4.0.4, but capturing a system email id we required above permission.
 
 ===
+#####Que : App is not generating GCM device-token?     
+Ans : This could be due to any one of the following reasons:      
+* In string.xml file on adding the line <string name="vendor_gcm_sender_id" translatable="false">YOUR_GCM_SENDER_ID</string>
+YOUR_GCM_SENDER_ID could have been set incorrectly.      
+* The permission has not set properly in the AndroidManifest.xml file. please verify YOUR_PACKAGE_NAME should be replace with you application package name.     
+
+===
 #####Que : I am getting Exception **java.lang.NoClassDefFoundError: android/os/AsyncTask**.    
 Ans : This is previously known issue of Google.       
 If you already have an Application class please add following code snippet to that Application class. 
