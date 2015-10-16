@@ -1,36 +1,33 @@
-[Uninstall Insights](https://github.com/uninstallio/android-sdk) SDK VERSION DETAILS
+##### Qn : I am getting a black notification.  
+Ans : This is because you are processing a push notification that has been sent by Uninstall.IO. In order to ignore it, please add code snippet given below to your class which receives your GCM message.
 
-===================
-##### Que : I am getting a black notification.  
-Ans : Add code snippet to your class which gets your GCM message.
 ```
 if (mIntent.getStringExtra("is_notiphi") != null) {
     return;
  }
 ```     
 ===
-##### Que : App getting crash and generate ResourceNotFoundException for notiphi_app_token or notiphi_app_secret.
+##### Qn : App is crashing and generates a ResourceNotFoundException for notiphi_app_token or notiphi_app_secret.
 Ans : Add notiphi_app_token & notiphi_app_secret in string.xml file.
 
 ===
-##### Que : Get ClassNotFoundException for com.notikum.notifypassive.UninstallSession or any class inside the package com.notikum.notifypassive.* or com.notikum.notifypassive.*.*
-Ans : Right click on Project-->Properties-->Java build path-->Order and Export tab-->Select **UnInstall.io** jar.
+##### Qn : Getting ClassNotFoundException for com.notikum.notifypassive.UninstallSession or any class inside the package com.notikum.notifypassive.* or com.notikum.notifypassive.*.*
+Ans : Most likely you forgot to add our jar. Please right click on Project-->Properties-->Java build path-->Order and Export tab-->Select **UnInstall.io** jar.
 
 ===
-##### Que : I am getting Exception Caused by: java.lang.ClassNotFoundException: Didn't find class com.google.android.gms.location.LocationServices.
-Ans : Uninstall SDK work only with Google play service version > 6.5 & above. Please update your Google Play Service.      
-**Note ::** You have concern with Location class, or if you don't want to compile Location services. Kindly contact us.
+##### Qn : I am getting Exception Caused by: java.lang.ClassNotFoundException: Didn't find class com.google.android.gms.location.LocationServices.
+Ans : Uninstall SDK works only with Google play services version greater than 6.5. Please update your Google Play Service.      
 
 ===
-##### Que : I am not getting email id of uninstall devices.
-Ans : You miss to write below permission in AndroidManifest.xml file.
+##### Qn : I am not getting email id of uninstalled devices.
+Ans : You forgot to add permission shown below. Please add in your AndroidManifest.xml file.
 ```
 <uses-permission android:name="android.permission.GET_ACCOUNTS" />
 ```
-**NOTE ::** The above permission is optional for android version 4.0.4, but capturing a system email id we required above permission.
+**NOTE ::** The above permission is optional for android version 4.0.4, but for capturing the system email id, we required above permission.
 
 ===
-#####Que : App is not generating GCM device-token?     
+#####Qn : App is not generating GCM device-token?     
 Ans : This could be due to any one of the following reasons:      
 * In string.xml file on adding the line <string name="vendor_gcm_sender_id" translatable="false">YOUR_GCM_SENDER_ID</string>
 YOUR_GCM_SENDER_ID could have been set incorrectly.      
